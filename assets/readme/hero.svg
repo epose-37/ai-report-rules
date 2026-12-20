@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+  <title id="title">AI 汇报 8 行规矩</title>
+  <desc id="desc">让 AI 先说结论，一次只问你一件事。右侧对比：改前一大段文字、问你 4 件事；改后 5 行，结论在第一句。</desc>
+  <rect width="1200" height="460" rx="28" fill="#F6F1E8"/>
+  <g transform="translate(64 10)" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif">
+    <text x="0" y="92" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" fill="#8A8378" letter-spacing="1">CLAUDE.md · AGENTS.md · 自定义指令</text>
+    <text x="0" y="172" font-size="64" font-weight="800" fill="#1F1C18">AI 汇报</text>
+    <text x="0" y="246" font-size="64" font-weight="800" fill="#2F6B4F">8 行规矩</text>
+    <text x="0" y="300" font-size="28" fill="#1F1C18">先说结论，</text>
+    <text x="0" y="340" font-size="28" fill="#1F1C18">一次只问你一件事。</text>
+    <text x="0" y="410" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="17" fill="#8A8378">github.com/epose-37/ai-report-rules · MIT</text>
+  </g>
+  <g transform="translate(560 40)" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif">
+    <g>
+      <rect x="0" y="0" width="250" height="380" rx="22" fill="#FFFFFF" stroke="#E2D9CB" stroke-width="2"/>
+      <text x="24" y="42" font-size="20" font-weight="700" fill="#8A8378">改前</text>
+      <g fill="#E8E1D6">
+        <rect x="24" y="62" width="202" height="12" rx="6"/><rect x="24" y="84" width="186" height="12" rx="6"/>
+        <rect x="24" y="106" width="202" height="12" rx="6"/><rect x="24" y="128" width="170" height="12" rx="6"/>
+        <rect x="24" y="150" width="202" height="12" rx="6"/><rect x="24" y="172" width="194" height="12" rx="6"/>
+        <rect x="24" y="194" width="140" height="12" rx="6"/>
+      </g>
+      <g font-size="19" fill="#B0A89B">
+        <text x="24" y="240">① 要不要加测试？</text>
+        <text x="24" y="268">② 要不要抽配置？</text>
+        <text x="24" y="296">③ 要不要升级？</text>
+        <text x="24" y="324">④ 要不要……</text>
+      </g>
+      <text x="24" y="360" font-size="18" fill="#D2483E">好了没？要我干嘛？</text>
+    </g>
+    <text x="268" y="200" font-size="28" fill="#8A8378">→</text>
+    <g transform="translate(306 0)">
+      <rect x="0" y="0" width="276" height="380" rx="22" fill="#FFFFFF" stroke="#2F6B4F" stroke-width="2.5"/>
+      <text x="24" y="42" font-size="20" font-weight="700" fill="#2F6B4F">改后 · 5 行</text>
+      <rect x="24" y="62" width="228" height="62" rx="12" fill="#DCEBE2"/>
+      <text x="38" y="89" font-size="20" font-weight="700" fill="#1F1C18">修好了：</text>
+      <text x="38" y="113" font-size="18" fill="#1F1C18">两个请求撞车</text>
+      <g font-size="19" fill="#1F1C18">
+        <text x="24" y="162"><tspan fill="#2F6B4F" font-weight="700">已确定</tspan> 连登 20 次没出现</text>
+        <text x="24" y="200"><tspan fill="#B7791F" font-weight="700">推测</tspan> 线上缓存要清</text>
+        <text x="24" y="238"><tspan fill="#1F1C18" font-weight="700">要你定</tspan> 校验留不留？</text>
+        <text x="24" y="264" font-size="17" fill="#5C564D">我推荐留</text>
+        <text x="24" y="306"><tspan fill="#1F1C18" font-weight="700">下一步</tspan> 手机登录试试</text>
+      </g>
+      <text x="24" y="360" font-size="18" fill="#2F6B4F">一眼看完，只做一件事</text>
+    </g>
+  </g>
+</svg>
