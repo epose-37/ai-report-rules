@@ -55,6 +55,12 @@ AI 干完活，回你一大段：先夸自己排查得多仔细，再讲一堆�
 - 简单的一两句话的问题，不用套格式，直接答。
 - 它守不住的时候，直接说「看不懂」「太长」。规矩里写了：听到这些不道歉、不解释，下一句直接变短。
 
+## 同系列
+
+- [开口预演](https://github.com/epose-37/talk-rehearsal)：和真人聊之前，先让 AI 扮演对方练一遍
+- [报价不心虚](https://github.com/epose-37/gig-quote)：接私活被问多少钱，4 个问题出一页报价单
+- [批奏折](https://github.com/epose-37/ai-red-pen)：AI 写稿上奏，你来准奏、驳回、朱批，它只改你准了的地方
+
 ## 来源与许可证
 
 - 看懂页的做法改自 [jeszhou/kandong-skill](https://github.com/jeszhou/kandong-skill)（MIT，一页枝鸥）。
